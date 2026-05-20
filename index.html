@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="main-content">
+        <!-- LOGIN CONTAINER -->
+        <div class="container" id="login-container">
+            <h1 class="header-text">Log into Instagram</h1>
+
+            <form class="form" id="login-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Mobile number, username or email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn login-btn" id="login-btn">Log in</button>
+            </form>
+
+            <a href="#" class="forgot-password">Forgot password?</a>
+
+            <div class="bottom-section">
+                <button type="button" class="btn fb-btn">
+                    <img src="facebook.png" alt="Facebook" style="width: 18px; height: 18px; margin-right: 8px;">
+                    Log in with Facebook
+                </button>
+
+                <button type="button" class="btn create-btn" id="show-signup">Create new account</button>
+
+                <div class="meta-logo">
+                    <img src="meta.png" alt="Meta" style="height: 14px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- SIGNUP CONTAINER -->
+        <div class="container" id="signup-container" style="display: none;">
+            <h1 class="header-text">Create an account</h1>
+
+            <form class="form" id="signup-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Mobile number or email" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn login-btn" id="signup-btn"
+                    style="color: #ffffff; background-color: #0064e0;">Sign up</button>
+            </form>
+
+            <div class="bottom-section">
+                <button type="button" class="btn create-btn" id="show-login">Log into existing account</button>
+
+                <div class="meta-logo">
+                    <img src="meta.png" alt="Meta" style="height: 14px;">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#">Meta</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Jobs</a>
+            <a href="#">Help</a>
+            <a href="#">API</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Locations</a>
+            <a href="#">Popular</a>
+            <a href="#">Instagram Lite</a>
+            <a href="#">Meta AI</a>
+            <a href="#">Threads</a>
+            <a href="#">Contact Uploading & Non-Users</a>
+            <a href="#">Meta Verified</a>
+        </div>
+        <div class="footer-copyright">
+            <span class="lang-selector">English <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"
+                    style="vertical-align: middle; margin-left: 2px;">
+                    <path d="M12 15.5l-6-6 1.5-1.5L12 12.5l4.5-4.5 1.5 1.5z"></path>
+                </svg></span>
+            <span>&copy; 2026 Instagram from Meta</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
